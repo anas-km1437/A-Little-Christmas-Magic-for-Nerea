@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8eaf2">
+<title>Un pequeño regalo para Nerea ✨</title>
+<style>
+:root{--pink:#f6cfe0;--lav:#ded5fa;--blue:#d3e9fa;--mint:#d9f0e5;--cream:#fff8e9;--ink:#594c62}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:linear-gradient(135deg,#fff4f7,#f2efff 48%,#eaf7fb);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#fff 1.5px,transparent 1.5px);background-size:28px 28px}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:3}
+.snow i{position:absolute;top:-15px;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 10px #fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) translateX(25px)}}
+main{position:relative;z-index:2;width:min(920px,92%);margin:34px auto 55px}
+.hero{position:relative;text-align:center;padding:58px 24px 42px;border:1px solid #fff;border-radius:32px;background:#ffffffb8;box-shadow:0 20px 60px #9c83b522;backdrop-filter:blur(12px);overflow:hidden}
+.eyebrow{font:600 .78rem Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#a887b5}
+h1{font-size:clamp(2.6rem,8vw,5.4rem);font-weight:normal;line-height:1.05;margin:14px 0;color:#8e719e}
+h1 span{color:#d89db9}
+.subtitle{font-size:1.12rem;line-height:1.8;max-width:590px;margin:0 auto;color:#776a80}
+.sprig{font-size:1.45rem;letter-spacing:12px;margin-top:22px}
+.puma-wrap{width:min(330px,75vw);margin:22px auto 0;position:relative}
+.puma-wrap svg{width:100%;height:auto;filter:drop-shadow(0 14px 12px #9e7b9c25)}
+.paw{position:absolute;font-size:2rem;animation:float 3s ease-in-out infinite}
+.paw.one{left:-8px;top:25%;animation-delay:.3s}.paw.two{right:0;bottom:20%;animation-delay:1s}
+@keyframes float{50%{transform:translateY(-9px) rotate(8deg)}}
+.section{margin-top:24px;padding:34px 28px;border:1px solid #fff;border-radius:28px;background:#ffffffbd;box-shadow:0 14px 40px #9c83b512;text-align:center}
+.section h2{font-size:clamp(1.7rem,5vw,2.4rem);font-weight:normal;color:#987aa7;margin:0 0 12px}
+.section p{font-size:1.05rem;line-height:1.8;margin:8px auto;max-width:650px}
+.colors{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px auto 8px}
+.swatch{width:48px;height:48px;border-radius:50%;border:4px solid #fff;box-shadow:0 4px 12px #79637a20}
+.surprise{background:linear-gradient(120deg,#f8d8e6,#e5dcfa,#d8edf9);padding:38px 24px}
+.gift{font-size:4.4rem;display:block;margin:5px auto 14px;cursor:pointer;transition:transform .25s;filter:drop-shadow(0 8px 8px #9a7a9a33)}
+.gift:hover{transform:translateY(-7px) rotate(-5deg)}
+button{border:0;border-radius:999px;padding:14px 25px;background:#a88ab7;color:white;font:600 .95rem Arial,sans-serif;cursor:pointer;box-shadow:0 8px 20px #a88ab744;transition:.2s}
+button:hover{transform:translateY(-2px);background:#9474a5}
+.reveal{display:none;margin:24px auto 0;padding:22px;border-radius:20px;background:#ffffffb8;max-width:600px;animation:appear .7s ease}
+.reveal.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.note{font-size:1.12rem!important}
+.signature{margin-top:25px!important;color:#a17da8;font-style:italic}
+footer{text-align:center;padding:28px 12px 5px;font: .85rem Arial,sans-serif;color:#9b8da1}
+.tiny{font: .78rem Arial,sans-serif;color:#a393aa;margin-top:15px}
+@media(max-width:600px){main{margin-top:14px}.hero{padding:42px 17px 30px}.section{padding:28px 18px}.subtitle{font-size:1rem}}
+</style>
+</head>
+<body>
+<div class="snow" aria-hidden="true" id="snow"></div>
+<main>
+  <section class="hero">
+    <div class="eyebrow">Una sorpresa navideña · 2026</div>
+    <h1>Para <span>Nerea</span> ✨</h1>
+    <p class="subtitle">Hay regalos que vienen envueltos en papel… y otros que vienen con un poquito de magia, colores suaves y una visita muy especial.</p>
+    <div class="sprig">❄️ ✧ 🎄 ✧ ❄️</div>
+    <div style="margin:34px auto 10px;max-width:330px;padding:28px 18px;border-radius:26px;background:linear-gradient(135deg,#fbe0eb,#e9e1fa,#dff0f8);">
+      <div style="font-size:4.8rem;line-height:1.5">❄️ ✨ 🎄</div>
+      <div style="font-size:1rem;color:#9b80a7;letter-spacing:.12em">UN POQUITO DE MAGIA</div>
+      <div style="font-size:2rem;margin-top:12px">♡</div>
+    </div>
+    <p class="tiny">Una Navidad llena de luz, dulzura y pequeños momentos especiales.</p>
+  </section>
+
+  <section class="section">
+    <h2>Un mundo en tonos pastel ☁️</h2>
+    <p>Me contaste que te gustan todos los colores pastel… así que este pequeño rincón está hecho con un poquito de cada uno: suave, alegre y lleno de calma, como una tarde bonita de invierno.</p>
+    <div class="colors" aria-label="Colores pastel">
+      <span class="swatch" style="background:#f5cbdc"></span><span class="swatch" style="background:#dfd2f6"></span><span class="swatch" style="background:#cde7f5"></span><span class="swatch" style="background:#d2eddf"></span><span class="swatch" style="background:#f8e6bd"></span><span class="swatch" style="background:#f4d4c6"></span>
+    </div>
+  </section>
+
+  <section class="section surprise">
+    <div class="eyebrow">Un regalo para ti</div>
+    <h2>¿Abrimos la sorpresa?</h2>
+    <span class="gift" id="gift" aria-hidden="true">🎁</span>
+    <button id="openGift" type="button">Abrir mi regalo ♡</button>
+    <div class="reveal" id="reveal" aria-live="polite">
+      <div style="font-size:2.2rem">🐾 🎄 ✨</div>
+      <p class="note">¡Feliz Navidad, Nerea!</p>
+      <p>Espero que estos días estén llenos de momentos bonitos, risas inesperadas y pequeñas cosas que te hagan feliz. Que nunca te falten motivos para sonreír… y muchos detalles bonitos que hagan especiales tus aventuras.</p>
+      <p>Este puma te manda un abrazo navideño enorme. Y yo te deseo lo mejor, hoy y siempre. ♡</p>
+      <p class="signature">Con cariño,<br><strong>Anas</strong></p>
+    </div>
+  </section>
+  <footer>Hecho por Anas · Con cariño y un poquito de travesura ♡<br><span class="tiny">Que tu Navidad sea tan bonita como tus colores favoritos.</span></footer>
+</main>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<34;i++){const f=document.createElement('i');f.style.left=Math.random()*100+'%';f.style.animationDuration=(7+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*15)+'s';f.style.opacity=.35+Math.random()*.6;f.style.transform=`scale(${.5+Math.random()})`;snow.appendChild(f)}
+const btn=document.getElementById('openGift'), reveal=document.getElementById('reveal'), gift=document.getElementById('gift');
+btn.addEventListener('click',()=>{reveal.classList.add('show');gift.textContent='🎀';btn.textContent='¡Sorpresa abierta! ♡';btn.disabled=true;btn.style.opacity='.75';});
+</script>
+</body>
+</html>
